@@ -42,3 +42,8 @@ next-env.d.ts
 
 # editor swap files
 *.swp
+
+# local planning docs (not published)
+prompt.txt
+PRD.md
+wireframe.png
