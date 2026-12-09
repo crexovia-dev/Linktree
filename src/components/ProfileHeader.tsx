@@ -12,8 +12,8 @@ export default function ProfileHeader({ profile }: { profile: Profile }) {
         priority
         className="h-42 w-42 rounded-full border-2 border-zinc-200 object-cover dark:border-zinc-700"
       />
-      <p className="mt-6 text-xl text-[#FF0000]">{profile.tagline}</p>
-      <p className="mt-2 whitespace-pre-line text-xl text-black dark:text-white">
+      <p className="mt-6 text-2xl text-[#FF0000]">{profile.tagline}</p>
+      <p className="mt-2 whitespace-pre-line text-lg text-black dark:text-white">
         {profile.bio}
       </p>
     </header>
