@@ -1,6 +1,8 @@
 // 보여주기용 더미 데이터입니다. 실제 내용은 나중에 이 파일만 수정하면 됩니다.
 
 export type Profile = {
+  /** 소개 첫 줄 (강조 문구) */
+  tagline: string;
   bio: string;
   imageUrl: string;
 };
@@ -16,8 +18,8 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
+  tagline: "Create What's Next.",
   bio: [
-    "Create What's Next.",
     "AI와 창의적인 아이디어, 기술을 결합해 상상을 현실로 만들어 갑니다.",
     "AI 영상·숏폼 드라마·광고 제작부터 바이브코딩까지, 다양한 창작 활동과 제작 과정, 실전 노하우를 공유합니다.",
   ].join("\n"),
