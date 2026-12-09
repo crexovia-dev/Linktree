@@ -1,4 +1,4 @@
-// 보여주기용 더미 데이터입니다. 실제 내용은 나중에 이 파일만 수정하면 됩니다.
+// 프로필과 링크 카드 데이터입니다. 내용을 바꿀 때는 이 파일만 수정하면 됩니다.
 
 export type Profile = {
   /** 소개 첫 줄 (강조 문구) */
@@ -7,8 +7,12 @@ export type Profile = {
   imageUrl: string;
 };
 
+/** 카드 배치 위치: social(왼쪽 열), content(오른쪽 열), contact(맨 아래 전체 폭) */
+export type LinkGroup = "social" | "content" | "contact";
+
 export type LinkItem = {
   id: string;
+  group: LinkGroup;
   title: string;
   url: string;
   /** 카드 왼쪽 아이콘에 표시할 짧은 글자 */
@@ -29,45 +33,91 @@ export const profile: Profile = {
 export const links: LinkItem[] = [
   {
     id: "x",
+    group: "social",
     title: "X",
-    url: "https://x.com",
+    url: "https://x.com/crexovia",
     badge: "X",
     badgeClassName: "bg-black text-white",
   },
   {
     id: "instagram",
-    title: "인스타그램",
-    url: "https://www.instagram.com",
+    group: "social",
+    title: "Instagram",
+    url: "https://www.instagram.com/crexovia/",
     badge: "IG",
     badgeClassName:
       "bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white",
   },
   {
     id: "threads",
-    title: "쓰레드",
-    url: "https://www.threads.net",
+    group: "social",
+    title: "Threads",
+    url: "https://www.threads.com/@crexovia",
     badge: "@",
     badgeClassName: "bg-zinc-900 text-white",
   },
   {
     id: "facebook",
-    title: "페이스북",
-    url: "https://www.facebook.com",
+    group: "social",
+    title: "Facebook",
+    url: "https://www.facebook.com/crexovia",
     badge: "f",
     badgeClassName: "bg-blue-600 text-white",
   },
   {
     id: "tiktok",
-    title: "틱톡",
-    url: "https://www.tiktok.com",
+    group: "social",
+    title: "TikTok",
+    url: "https://www.tiktok.com/@crexovia",
     badge: "TT",
     badgeClassName: "bg-zinc-950 text-cyan-300",
   },
   {
     id: "blog",
-    title: "블로그",
-    url: "https://example.com",
+    group: "content",
+    title: "Blog",
+    url: "https://blog.naver.com/crexoviastudio",
     badge: "B",
     badgeClassName: "bg-emerald-500 text-white",
+  },
+  {
+    id: "youtube",
+    group: "content",
+    title: "YouTube",
+    url: "https://www.youtube.com/@crexovia",
+    badge: "▶",
+    badgeClassName: "bg-red-600 text-white",
+  },
+  {
+    id: "github",
+    group: "content",
+    title: "Github",
+    url: "https://github.com/crexovia-dev",
+    badge: "GH",
+    badgeClassName: "bg-zinc-800 text-white",
+  },
+  {
+    id: "slack",
+    group: "content",
+    title: "Slack",
+    url: "https://crexoviastudio.slack.com",
+    badge: "#",
+    badgeClassName: "bg-[#4A154B] text-white",
+  },
+  {
+    id: "notion",
+    group: "content",
+    title: "Notion",
+    url: "https://crexovia.notion.site",
+    badge: "N",
+    badgeClassName: "border border-zinc-900 bg-white text-black",
+  },
+  {
+    id: "email",
+    group: "contact",
+    title: "Email",
+    url: "mailto:crexovia@gmail.com",
+    badge: "@",
+    badgeClassName: "bg-sky-500 text-white",
   },
 ];
