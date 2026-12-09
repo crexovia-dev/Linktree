@@ -1,7 +1,6 @@
 // 보여주기용 더미 데이터입니다. 실제 내용은 나중에 이 파일만 수정하면 됩니다.
 
 export type Profile = {
-  name: string;
   bio: string;
   imageUrl: string;
 };
@@ -17,7 +16,6 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
-  name: "윤재식",
   bio: "World's best AI Creator, Vibe Coder",
   imageUrl: "/profile.png",
 };
