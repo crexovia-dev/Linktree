@@ -2,7 +2,7 @@ import { connection } from "next/server";
 import { links } from "@/data/profile";
 import { getClicksCollection } from "@/lib/mongodb";
 
-const linkIds = new Set(links.map((link) => link.id));
+const linkIds = new Set(links.filter((link) => link.url).map((link) => link.id));
 
 /** 모든 링크의 현재 클릭 수를 { [링크 id]: 클릭 수 } 형태로 돌려준다 */
 export async function GET() {

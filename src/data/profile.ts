@@ -14,7 +14,8 @@ export type LinkItem = {
   id: string;
   group: LinkGroup;
   title: string;
-  url: string;
+  /** 없으면 클릭할 수 없는 안내 카드로 표시되고 클릭 수도 집계하지 않는다 */
+  url?: string;
   /** 카드 왼쪽 아이콘에 표시할 짧은 글자 */
   badge: string;
   /** 아이콘 배경색 (Tailwind 클래스) */
@@ -65,14 +66,6 @@ export const links: LinkItem[] = [
     badgeClassName: "bg-blue-600 text-white",
   },
   {
-    id: "tiktok",
-    group: "social",
-    title: "TikTok",
-    url: "https://www.tiktok.com/@crexovia",
-    badge: "TT",
-    badgeClassName: "bg-zinc-950 text-cyan-300",
-  },
-  {
     id: "blog",
     group: "content",
     title: "Blog",
@@ -97,26 +90,17 @@ export const links: LinkItem[] = [
     badgeClassName: "bg-zinc-800 text-white",
   },
   {
-    id: "slack",
+    id: "tiktok",
     group: "content",
-    title: "Slack",
-    url: "https://crexoviastudio.slack.com",
-    badge: "#",
-    badgeClassName: "bg-[#4A154B] text-white",
-  },
-  {
-    id: "notion",
-    group: "content",
-    title: "Notion",
-    url: "https://crexovia.notion.site",
-    badge: "N",
-    badgeClassName: "border border-zinc-900 bg-white text-black",
+    title: "TikTok",
+    url: "https://www.tiktok.com/@crexovia",
+    badge: "TT",
+    badgeClassName: "bg-zinc-950 text-cyan-300",
   },
   {
     id: "email",
     group: "contact",
-    title: "Email",
-    url: "mailto:crexovia@gmail.com",
+    title: "Email : crexovia@gmail.com",
     badge: "@",
     badgeClassName: "bg-sky-500 text-white",
   },
