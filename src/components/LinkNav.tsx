@@ -50,9 +50,9 @@ export default function LinkNav() {
     }
   }
 
-  function LinkList({ group, className = "" }: { group: LinkGroup; className?: string }) {
+  function LinkList({ group }: { group: LinkGroup }) {
     return (
-      <ul className={`flex flex-col gap-3 ${className}`}>
+      <ul className="flex flex-col gap-3">
         {links
           .filter((link) => link.group === group)
           .map((link) => (
@@ -69,14 +69,13 @@ export default function LinkNav() {
   }
 
   return (
-    // 모바일: 한 줄로 쌓기 / sm 이상: 왼쪽 social, 오른쪽 content, 아래 contact 전체 폭
+    // 모바일: 한 줄로 쌓기 / sm 이상: 왼쪽 social, 오른쪽 content
     <nav
       aria-label="링크 목록"
       className="mx-auto mt-10 grid w-full max-w-xs gap-3 sm:max-w-2xl sm:grid-cols-2 sm:gap-x-12"
     >
       {LinkList({ group: "social" })}
       {LinkList({ group: "content" })}
-      {LinkList({ group: "contact", className: "sm:col-span-2" })}
     </nav>
   );
 }

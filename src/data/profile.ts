@@ -7,8 +7,8 @@ export type Profile = {
   imageUrl: string;
 };
 
-/** 카드 배치 위치: social(왼쪽 열), content(오른쪽 열), contact(맨 아래 전체 폭) */
-export type LinkGroup = "social" | "content" | "contact";
+/** 카드 배치 위치: social(왼쪽 열), content(오른쪽 열) */
+export type LinkGroup = "social" | "content";
 
 export type LinkItem = {
   id: string;
@@ -58,12 +58,11 @@ export const links: LinkItem[] = [
     badgeClassName: "bg-zinc-900 text-white",
   },
   {
-    id: "facebook",
+    id: "email",
     group: "social",
-    title: "Facebook",
-    url: "https://www.facebook.com/crexovia",
-    badge: "f",
-    badgeClassName: "bg-blue-600 text-white",
+    title: "Email : crexovia@gmail.com",
+    badge: "@",
+    badgeClassName: "bg-sky-500 text-white",
   },
   {
     id: "blog",
@@ -96,12 +95,5 @@ export const links: LinkItem[] = [
     url: "https://www.tiktok.com/@crexovia",
     badge: "TT",
     badgeClassName: "bg-zinc-950 text-cyan-300",
-  },
-  {
-    id: "email",
-    group: "contact",
-    title: "Email : crexovia@gmail.com",
-    badge: "@",
-    badgeClassName: "bg-sky-500 text-white",
   },
 ];
